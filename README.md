@@ -3,6 +3,7 @@
 [![Repo_Status_Badge](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://cran.r-project.org/package=oneway)
 [![PyPi](https://img.shields.io/pypi/v/rootpheno)](https://pypi.org/project/rootpheno/)
 [![Downloads](https://img.shields.io/pypi/dm/rootpheno)](https://pypi.org/project/rootpheno)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24808747.svg)](https://doi.org/10.5281/zenodo.24808747)
 <!-- [![Total Downloads](https://static.pepy.tech/badge/rootpheno)](https://pepy.tech/projects/rootpheno) -->
 
 Python package for plant root phenotyping.
