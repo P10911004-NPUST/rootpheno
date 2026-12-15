@@ -94,6 +94,15 @@ def guess_grouping(filename: list[str]) -> list[str | None]:
 
 
 def guess_ordering(csv: pd.DataFrame) -> pd.DataFrame:
+    ''' Guess the images order based on the stage position
+
+        The coordinates of the stage start from distal (top) to proximal (bottom), left to right
+        For example, the (x, y) coordinates taken from the four corner side of the stage:
+        upper left  -> (-68011.117, -58697.964)
+        upper right -> (63627.569, -58724.59)
+        lower right -> (63627.569, 42997.199)
+        lower left  -> (-67973.884, 43516.841)
+    '''
     df_all = csv.sort_values("grouping")
     df_all = df_all[df_all["grouping"].notna()].copy()
     ordering = {"img_path": [], "ordering": []}
